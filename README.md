@@ -15,6 +15,4 @@
 - sssn_@outlook.com
 - zhao_zilin@outlook.com
 
-## 个人博客
-- [石上三年Official](https://blog.sssn.tech)
 
