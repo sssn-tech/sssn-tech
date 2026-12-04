@@ -4,8 +4,8 @@
 ## 关于我
 - 吉林大学 软件学院 -> 南京大学 智能科学与技术学院, 目前研一
 - 学习兴趣: RL / LLM agent
-- 现在在字节做算法实习
-- 欢迎找我讨论各种有趣的问题！
+- 我目前在 [MemoraX](https://www.memoraxai.com/) 学习 Agent 记忆与自我改进的问题, 在这之前, 我曾在[字节跳动](https://www.bytedance.com/)做 RL for 广告与营销方面的实习
+- 欢迎找我讨论各种有趣的问题!
 
 ## 活跃平台
 - [绿群(一群)](https://github.com/CS-BAOYAN/CS-BAOYAN-Wiki/)
